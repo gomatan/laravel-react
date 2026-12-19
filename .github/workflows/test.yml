@@ -1,0 +1,50 @@
+name: Laravel Tests
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: mbstring, pdo_sqlite
+
+      - name: Install Composer dependencies
+        working-directory: src
+        run: composer install --prefer-dist --no-progress --no-interaction
+
+      - name: Setup Laravel environment
+        working-directory: src
+        run: cp .env.example .env
+
+      - name: Setup Laravel key
+        working-directory: src
+        run: php artisan key:generate
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+
+      - name: Install Node.js dependencies
+        working-directory: src
+        run: npm ci
+
+      - name: Build
+        working-directory: src
+        run: npm run build
+
+      - name: Run Laravel tests
+        working-directory: src
+        run: php artisan test

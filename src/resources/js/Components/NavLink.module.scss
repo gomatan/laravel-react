@@ -1,0 +1,38 @@
+.navLink {
+    display: inline-flex;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+    padding: 0.25rem 0.25rem 0;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    transition: all 150ms ease-in-out;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.active {
+    border-bottom-color: $indigo-400;
+    color: $gray-900;
+
+    &:focus {
+        border-bottom-color: $indigo-700;
+    }
+}
+
+.inactive {
+    border-bottom-color: transparent;
+    color: $gray-500;
+
+    &:hover {
+        border-bottom-color: $gray-300;
+        color: $gray-700;
+    }
+
+    &:focus {
+        border-bottom-color: $gray-300;
+        color: $gray-700;
+    }
+}

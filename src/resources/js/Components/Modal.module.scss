@@ -1,0 +1,124 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    overflow-y: auto;
+    padding: 1.5rem 1rem;
+    transform: translate(0);
+    transition-property: all;
+    transition-timing-function: ease-in-out;
+
+    @media (min-width: 640px) {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(107, 114, 128, 0.75);
+}
+
+.panel {
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: $white;
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    transform: translate(0);
+    transition-property: all;
+    transition-timing-function: ease-in-out;
+
+    @media (min-width: 640px) {
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+// 最大幅
+.maxWidthSm {
+    @media (min-width: 640px) {
+        max-width: 24rem;
+    }
+}
+
+.maxWidthMd {
+    @media (min-width: 640px) {
+        max-width: 28rem;
+    }
+}
+
+.maxWidthLg {
+    @media (min-width: 640px) {
+        max-width: 32rem;
+    }
+}
+
+.maxWidthXl {
+    @media (min-width: 640px) {
+        max-width: 36rem;
+    }
+}
+
+.maxWidth2xl {
+    @media (min-width: 640px) {
+        max-width: 42rem;
+    }
+}
+
+// Transition
+.duration200 {
+    transition-duration: 200ms;
+}
+
+.enterEaseOut {
+    transition-timing-function: ease-out;
+    transition-duration: 300ms;
+}
+
+.leaveEaseIn {
+    transition-timing-function: ease-in;
+    transition-duration: 200ms;
+}
+
+.opacity0 {
+    opacity: 0;
+}
+
+.opacity100 {
+    opacity: 1;
+}
+
+.panelEnterFrom {
+    opacity: 0;
+    transform: translateY(1rem);
+
+    @media (min-width: 640px) {
+        transform: translateY(0) scale(0.95);
+    }
+}
+
+.panelEnterTo {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.panelLeaveFrom {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.panelLeaveTo {
+    opacity: 0;
+    transform: translateY(1rem);
+
+    @media (min-width: 640px) {
+        transform: translateY(0) scale(0.95);
+    }
+}

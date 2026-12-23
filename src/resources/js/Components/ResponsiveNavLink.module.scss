@@ -1,0 +1,47 @@
+.navLink {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+    border-left: 4px solid transparent;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-inline-start: 0.75rem;
+    padding-inline-end: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+    transition: all 150ms ease-in-out;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.active {
+    border-left-color: $indigo-400;
+    background-color: $indigo-50;
+    color: $indigo-700;
+
+    &:focus {
+        border-left-color: $indigo-700;
+        background-color: $indigo-100;
+        color: $indigo-800;
+    }
+}
+
+.inactive {
+    border-left-color: transparent;
+    color: $gray-600;
+
+    &:hover {
+        border-left-color: $gray-300;
+        background-color: $gray-50;
+        color: $gray-800;
+    }
+
+    &:focus {
+        border-left-color: $gray-300;
+        background-color: $gray-50;
+        color: $gray-800;
+    }
+}

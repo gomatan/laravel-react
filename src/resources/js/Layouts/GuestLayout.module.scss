@@ -1,0 +1,36 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    background-color: $gray-100;
+    padding-top: 1.5rem;
+
+    @media (min-width: 640px) {
+        justify-content: center;
+        padding-top: 0;
+    }
+}
+
+.logo {
+    width: 5rem;
+    height: 5rem;
+    fill: currentColor;
+    color: $gray-500;
+}
+
+.content {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 1.5rem;
+    background-color: $white;
+    padding: 1rem 1.5rem;
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -2px rgba(0, 0, 0, 0.1);
+
+    @media (min-width: 640px) {
+        max-width: 28rem;
+        border-radius: 0.5rem;
+    }
+}

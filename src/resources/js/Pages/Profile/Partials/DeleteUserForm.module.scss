@@ -1,0 +1,59 @@
+.section {
+    > * + * {
+        margin-top: 1.5rem;
+    }
+}
+
+.heading {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 500;
+    color: $gray-900;
+}
+
+.description {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: $gray-600;
+}
+
+.modalForm {
+    padding: 1.5rem;
+}
+
+.passwordGroup {
+    margin-top: 1.5rem;
+}
+
+.srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+.passwordInput {
+    display: block;
+    width: 75%;
+    margin-top: 0.25rem;
+}
+
+.error {
+    margin-top: 0.5rem;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+}
+
+.deleteButton {
+    margin-inline-start: 0.75rem;
+}

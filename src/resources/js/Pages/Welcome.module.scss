@@ -1,0 +1,126 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: $slate-50;
+    color: $slate-800;
+}
+
+.header {
+    background-color: $white;
+    border-bottom: 1px solid $slate-200;
+
+    .headerInner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px 24px;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: bold;
+        color: $slate-900;
+    }
+
+    .nav {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .loginButton,
+    .primaryButton {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s;
+    }
+
+    .loginButton {
+        color: $slate-600;
+
+        &:hover {
+            background-color: $slate-100;
+        }
+    }
+
+    .primaryButton {
+        background-color: $blue-600;
+        color: $white;
+
+        &:hover {
+            background-color: $blue-700;
+        }
+    }
+}
+
+.main {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+
+.hero {
+    text-align: center;
+
+    .subtitle {
+        margin-bottom: 16px;
+        color: $blue-600;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.3em;
+    }
+
+    .title {
+        margin-bottom: 24px;
+        color: $slate-900;
+        font-size: 56px;
+        font-weight: bold;
+    }
+
+    .description {
+        color: $slate-600;
+        font-size: 18px;
+        line-height: 1.8;
+    }
+}
+
+.footer {
+    padding: 24px;
+    border-top: 1px solid $slate-200;
+    background-color: $white;
+    color: $slate-500;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .header {
+        .headerInner {
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            font-size: 18px;
+        }
+    }
+
+    .hero {
+        .title {
+            font-size: 36px;
+        }
+
+        .description {
+            font-size: 16px;
+        }
+    }
+}

@@ -1,0 +1,111 @@
+.dropdown {
+    position: relative;
+}
+
+// ドロップダウンの外側
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+}
+
+// ドロップダウンの表示部分
+.content {
+    position: absolute;
+    z-index: 50;
+    margin-top: 0.5rem;
+    border-radius: 0.375rem;
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+// 左寄せ
+.left {
+    inset-inline-start: 0;
+    transform-origin: top left;
+
+    &:dir(rtl) {
+        transform-origin: top right;
+    }
+}
+
+// 右寄せ
+.right {
+    inset-inline-end: 0;
+    transform-origin: top right;
+
+    &:dir(rtl) {
+        transform-origin: top left;
+    }
+}
+
+// 幅
+.width48 {
+    width: 12rem;
+}
+
+// 内側
+.inner {
+    border-radius: 0.375rem;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+// デフォルトのコンテンツ
+.defaultContent {
+    padding: 0.25rem 0;
+    background-color: $white;
+}
+
+// 表示アニメーション
+.enter {
+    transition: opacity 200ms ease-out,
+        transform 200ms ease-out;
+}
+
+.enterFrom {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+.enterTo {
+    opacity: 1;
+    transform: scale(1);
+}
+
+// 非表示アニメーション
+.leave {
+    transition: opacity 75ms ease-in,
+        transform 75ms ease-in;
+}
+
+.leaveFrom {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.leaveTo {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+// リンク
+.link {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 1rem;
+    text-align: start;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: $gray-700;
+    transition: background-color 150ms ease-in-out;
+
+    &:hover {
+        background-color: $gray-100;
+    }
+
+    &:focus {
+        background-color: $gray-100;
+        outline: none;
+    }
+}

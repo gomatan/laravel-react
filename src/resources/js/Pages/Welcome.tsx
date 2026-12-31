@@ -1,10 +1,13 @@
 import { PageProps } from '@/types';
 import { Head, Link } from '@inertiajs/react';
 import styles from './Welcome.module.scss';
+import Toast from '@/Components/Toast';
 
 export default function Welcome({ auth }: PageProps) {
     return (
         <>
+            <Toast />
+            
             <Head title="アプリ制作研究所" />
 
             <div className={styles.container}>
